@@ -1,0 +1,1 @@
+Kacper Kaczynski - Tækniskólinn - Tölvubraut - Verksmiðja 1
