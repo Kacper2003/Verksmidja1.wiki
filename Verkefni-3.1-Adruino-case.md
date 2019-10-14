@@ -7,3 +7,6 @@ Til þess að allt virki eins og ég vil, þurfti ég að mæla tölvuna og bæt
 * Að festa hana við kassann
 * Gera pláss fyrir öll tengin
 * Gera lok á kassan
+
+**Verkferlið**
+Notað var Tinkercad til þess að hanna kassan og koma honum úr tölvuskjánum yfir í hendurnar okkar. Síðan notaði ég allskonar mælitæki til þess að mæla tölvuna og götin í henni.
