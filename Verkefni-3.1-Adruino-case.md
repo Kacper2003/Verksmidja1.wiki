@@ -11,6 +11,8 @@ Til þess að allt virki eins og ég vil, þurfti ég að mæla tölvuna og bæt
 **Verkferlið**
 Notað var Tinkercad til þess að hanna kassan og koma honum úr tölvuskjánum yfir í hendurnar okkar. Síðan notaði ég allskonar mælitæki til þess að mæla tölvuna og götin í henni.
 
+![Hönnunarteikning í Tinkercad](https://www.tinkercad.com/things/gRlWTjoeK3B-arduino-case-kacper)
+
 **Myndir af mælingum**
 ![](https://github.com/Kacper2003/Verksmidja1/blob/master/Screenshots/Screenshot%20(1).png)
 ![](https://github.com/Kacper2003/Verksmidja1/blob/master/Screenshots/Screenshot%20(2).png)
