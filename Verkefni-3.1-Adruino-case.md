@@ -13,7 +13,7 @@ Notað var Tinkercad til þess að hanna kassan og koma honum úr tölvuskjánum
 
 [Hönnunarteikning í Tinkercad](https://www.tinkercad.com/things/gRlWTjoeK3B-arduino-case-kacper)
 
-[Niðurhala hönnunarteikningu]()
+[Niðurhala hönnunarteikningu](https://github.com/Kacper2003/Verksmidja1/blob/master/Arduino%20case%20Kacper%20(1).stl)
 
 **Myndir af mælingum**
 ![](https://github.com/Kacper2003/Verksmidja1/blob/master/Screenshots/Screenshot%20(1).png)
