@@ -6,5 +6,7 @@ Notað var forritið Inkscape og extensionið "Boxed Tab Maker" sem var gert af 
 
 [Niðurhala PDF skrá af hönnun](https://github.com/Kacper2003/Verksmidja1/blob/master/Kacper.pdf)
 
+![](https://github.com/Kacper2003/Verksmidja1/blob/master/Kacper.svg)
+
 
 
