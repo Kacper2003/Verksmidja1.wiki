@@ -21,4 +21,4 @@ Notað var Tinkercad til þess að hanna kassan og koma honum úr tölvuskjánum
 ![](https://github.com/Kacper2003/Verksmidja1/blob/master/Screenshots/Screenshot%20(4).png)
 
 **Mynd af "final product"**
-![]
+![](https://github.com/Kacper2003/Verksmidja1/blob/master/Screenshots/Arduino_case.jpg)
