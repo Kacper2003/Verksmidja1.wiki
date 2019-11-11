@@ -19,3 +19,6 @@ Notað var Tinkercad til þess að hanna kassan og koma honum úr tölvuskjánum
 ![](https://github.com/Kacper2003/Verksmidja1/blob/master/Screenshots/Screenshot%20(1).png)
 ![](https://github.com/Kacper2003/Verksmidja1/blob/master/Screenshots/Screenshot%20(2).png)
 ![](https://github.com/Kacper2003/Verksmidja1/blob/master/Screenshots/Screenshot%20(4).png)
+
+**Mynd af "final product"**
+![]
