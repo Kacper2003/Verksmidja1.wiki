@@ -8,5 +8,8 @@ Notað var forritið Inkscape og extensionið "Boxed Tab Maker" sem var gert af 
 
 ![](https://github.com/Kacper2003/Verksmidja1/blob/master/Kacper.svg)
 
+**Mynd af "final product**
+
+![](https://github.com/Kacper2003/Verksmidja1/blob/master/Screenshots/IMG_1975.jpg)
 
 
