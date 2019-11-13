@@ -1,6 +1,6 @@
 **Link fyrir 4.2**
 https://github.com/Kacper2003/Verksmidja1/blob/master/Screenshots/IMG_1957.mov
-![](https://github.com/Kacper2003/Verksmidja1/blob/master/Screenshots/CodeBlink.txt)
+[](https://github.com/Kacper2003/Verksmidja1/blob/master/Screenshots/CodeBlink.txt)
 **Link fyrir 4.3**
 https://github.com/Kacper2003/Verksmidja1/blob/master/Screenshots/IMG_1958.mov
 
