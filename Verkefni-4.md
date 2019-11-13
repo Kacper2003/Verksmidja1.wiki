@@ -1,1 +1,1 @@
-# Link fyrir 4.2 
+**Link fyrir 4.2**
