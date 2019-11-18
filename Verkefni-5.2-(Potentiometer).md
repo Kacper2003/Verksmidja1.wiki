@@ -1,1 +1,5 @@
-...
+**Svör við spurningum**
+
+**I** Hann breytir "analog signal" í ákveðna tölu á ákveðnu bili, fer eftir hversu mörg V hann tekur og hversu marga bita hann er.
+
+**II** Þá mun hann bara virka sem "digital", annaðhvort "HIGH" eða "LOW".
