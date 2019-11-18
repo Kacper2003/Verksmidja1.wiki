@@ -6,3 +6,4 @@
 ## Verkefni 5
 
 * [Verkefni 5.1](https://github.com/Kacper2003/Verksmidja1/wiki/Verkefni-5.1-(Pushbutton))
+* [Verkefni 5.2](https://github.com/Kacper2003/Verksmidja1/wiki/Verkefni-5.2-(Potentiometer))
