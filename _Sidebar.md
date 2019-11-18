@@ -4,3 +4,5 @@
 * [Verkefni 3.2 Geymslubox](https://github.com/Kacper2003/Verksmidja1/wiki/Verkefni-3.2-Laser-cut-box)
 * [Verkefni 4 ](https://github.com/Kacper2003/Verksmidja1/wiki/Verkefni-4)
 ## Verkefni 5
+
+* [Verkefni 5.1](https://github.com/Kacper2003/Verksmidja1/wiki/Verkefni-5.1-(Pushbutton))
