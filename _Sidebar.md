@@ -8,3 +8,7 @@
 * [Verkefni 5.1](https://github.com/Kacper2003/Verksmidja1/wiki/Verkefni-5.1-(Pushbutton))
 * [Verkefni 5.2](https://github.com/Kacper2003/Verksmidja1/wiki/Verkefni-5.2-(Potentiometer))
 * [Verkefni 5.3](https://github.com/Kacper2003/Verksmidja1/wiki/Verkefni-5.3-(Using-the-Serial-Monitor))
+* [Verkefni 5.4]()
+* [Verkefni 5.5]()
+* [Verkefni 5.6]()
+* [Verkefni 5.7]()
