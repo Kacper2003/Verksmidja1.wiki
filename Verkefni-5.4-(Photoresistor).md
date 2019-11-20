@@ -1,6 +1,5 @@
 **Svör við spurningum**
 
-**I** map(a, b, c, d, e)
+**I**
 
-a = talan sem á að "map'a"
-b = sssss
+_map(a, b, c, d, e)_
