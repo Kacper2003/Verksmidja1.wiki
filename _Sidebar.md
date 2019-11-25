@@ -9,6 +9,6 @@
 * [Verkefni 5.2](https://github.com/Kacper2003/Verksmidja1/wiki/Verkefni-5.2-(Potentiometer))
 * [Verkefni 5.3](https://github.com/Kacper2003/Verksmidja1/wiki/Verkefni-5.3-(Using-the-Serial-Monitor))
 * [Verkefni 5.4](https://github.com/Kacper2003/Verksmidja1/wiki/Verkefni-5.4-(Photoresistor))
-* [Verkefni 5.5]()
+* [Verkefni 5.5](https://github.com/Kacper2003/Verksmidja1/wiki/Verkefni-5.6-(Ultrasonic-distance-sensor))
 * [Verkefni 5.6]()
 * [Verkefni 5.7]()
