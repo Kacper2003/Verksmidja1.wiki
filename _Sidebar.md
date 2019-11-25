@@ -11,4 +11,4 @@
 * [Verkefni 5.4](https://github.com/Kacper2003/Verksmidja1/wiki/Verkefni-5.4-(Photoresistor))
 * [Verkefni 5.5]()
 * [Verkefni 5.6](https://github.com/Kacper2003/Verksmidja1/wiki/Verkefni-5.6-(Ultrasonic-distance-sensor))
-* [Verkefni 5.7]()
+* [Verkefni 5.7](https://github.com/Kacper2003/Verksmidja1/wiki/Verkefni-5.7-(Light-theremin))
