@@ -5,3 +5,5 @@
 **II** Því annars kemur floating state og rásin virkar ekki rétt.
 
 **III** Við þurfum að skipta "LOW" í "HIGH" í "if" breytunni og öfugt.
+
+![Myndband](https://youtu.be/a7ELjMtb1EI)
