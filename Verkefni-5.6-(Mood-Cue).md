@@ -5,3 +5,5 @@
 **II** Vegna þess að þeir eru hannaðir til þessa að breyta hringlaga hreyfingu í linear, sem hefur oftast range í kringum 180 gráður.
 
 [Myndband](https://youtu.be/5UGSTm1sI84)
+
+[Kóði](https://github.com/Kacper2003/Verksmidja1/blob/master/Code%205/Code5.6.TXT)
