@@ -15,3 +15,5 @@ _map(a, b, c, d, e)_
 **e** = hæsta talan af "range" sem við viljum stilla
 
 Talan þarf að vera á bilinu 0 - 255 því það ræður bara við 8 - bita tölu.
+
+[Myndband](https://youtu.be/BJBlykQI6xQ)
