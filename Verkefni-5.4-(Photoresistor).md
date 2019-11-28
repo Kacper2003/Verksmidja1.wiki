@@ -17,3 +17,5 @@ _map(a, b, c, d, e)_
 Talan þarf að vera á bilinu 0 - 255 því það ræður bara við 8 - bita tölu.
 
 [Myndband](https://youtu.be/BJBlykQI6xQ)
+
+[Kóði](https://github.com/Kacper2003/Verksmidja1/blob/master/Code%205/Code5.4.TXT)
