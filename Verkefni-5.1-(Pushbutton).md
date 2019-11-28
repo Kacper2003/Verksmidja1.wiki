@@ -6,4 +6,4 @@
 
 **III** Við þurfum að skipta "LOW" í "HIGH" í "if" breytunni og öfugt.
 
-![Myndband](https://youtu.be/a7ELjMtb1EI)
+[Myndband](https://youtu.be/a7ELjMtb1EI)
