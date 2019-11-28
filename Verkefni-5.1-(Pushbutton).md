@@ -8,4 +8,4 @@
 
 [Myndband](https://youtu.be/a7ELjMtb1EI)
 
-![Kóði](https://github.com/Kacper2003/Verksmidja1/blob/master/Code%205/Code5.1.TXT)
+!![nei](https://github.com/Kacper2003/Verksmidja1/blob/master/Code%205/Code5.1.TXT)
