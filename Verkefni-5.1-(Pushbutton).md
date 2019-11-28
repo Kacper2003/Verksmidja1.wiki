@@ -7,3 +7,5 @@
 **III** Við þurfum að skipta "LOW" í "HIGH" í "if" breytunni og öfugt.
 
 [Myndband](https://youtu.be/a7ELjMtb1EI)
+
+![](https://github.com/Kacper2003/Verksmidja1/blob/master/Code%205/Code5.1.TXT)
